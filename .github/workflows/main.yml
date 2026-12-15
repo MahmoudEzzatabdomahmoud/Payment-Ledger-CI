@@ -1,0 +1,19 @@
+name: Payment Ledger CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate Payment Ledger
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run ledger validation
+        run: bash scripts/check_ledger.sh
