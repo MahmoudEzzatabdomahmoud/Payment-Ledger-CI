@@ -8,6 +8,9 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
   ledger-ci-gate:
     name: Validate Payment Ledger
@@ -32,3 +35,4 @@ jobs:
           name: payment-ledger-report
           path: REPORT.md
           if-no-files-found: error
+
