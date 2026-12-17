@@ -1,8 +1,8 @@
 #!/bin/bash
 
 target_dir="${1:-batches}"
-maintainer_id="231018121"
-high_value_limit=550
+maintainer_id="231018525"
+high_value_limit=750
 
 total_tx=0
 approved_volume=0
